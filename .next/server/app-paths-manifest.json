@@ -1,0 +1,7 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/api/leads/route": "app/api/leads/route.js",
+  "/api/send/route": "app/api/send/route.js",
+  "/api/generate-leads/route": "app/api/generate-leads/route.js"
+}
